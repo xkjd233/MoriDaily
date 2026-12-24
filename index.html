@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f7f5"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="日常"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="日常是一款免登录的居家训练、饮食与睡眠记录工具。六日训练计划、68 份家常食谱和本地备份，电脑与手机都能用。">
+<meta name="referrer" content="no-referrer"><title>日常 · 居家训练</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><div class="brand"><svg viewBox="0 0 36 36" width="35" height="35" aria-hidden="true"><rect width="36" height="36" fill="#115944" rx="12"/><circle cx="23" cy="12" r="5" fill="#ffce7c"/><path d="M6 24L14 12L23 25M19 25L25 18L30 25" stroke="#f5fff4" fill="none" stroke-linecap="round" stroke-width="2.8" stroke-linejoin="round"/></svg>日常</div>
+<span id="today"></span><button class="icon" data-go="settings" aria-label="设置和备份" id="gear"></button></header>
+<div id="fail" role="alert" hidden></div><main id="main"></main>
+<div id="timer" hidden><output id="timeText"></output><button data-go="more">加 30 秒</button><button data-go="cancel">结束</button></div>
+<nav id="nav" aria-label="主菜单"></nav>
+<dialog id="panel" aria-labelledby="heading"></dialog><div id="toast" role="status" hidden></div>
+<noscript>需要开启 JavaScript 才能在本机记录训练。</noscript>
+<script src="recipes.js"></script><script src="base.js"></script><script src="main.js"></script></body></html>
